@@ -1,0 +1,44 @@
+# yii console commands
+/yii
+/yii_test
+/yii_test.bat
+
+# phpstorm
+.idea
+
+# vscode
+.vscode
+
+# netbeans
+nbproject
+
+# zend studio
+.buildpath
+.project
+.settings
+
+# windows
+Thumbs.db
+
+# composer
+/vendor
+composer.phar
+
+# mac
+.DS_Store
+
+# phpunit
+phpunit.phar
+/phpunit.xml
+
+# vagrant
+/.vagrant
+
+# logs y runtime (IMPORTANTE)
+runtime/
+*/runtime/
+
+# assets generados
+frontend/web/assets/
+backend/web/assets/
+api/web/assets/
